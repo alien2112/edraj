@@ -7,7 +7,6 @@ import Cart from './pages/Cart';
 import Quote from './pages/Quote';
 import About from './pages/About';
 import Contact from './pages/Contact';
-import Dashboard from './pages/admin/Dashboard';
 import AuthModal from './components/AuthModal';
 import Header from './components/Header';
 import { api, setAuthToken } from './services/api';
@@ -97,8 +96,6 @@ export default function App() {
           <Route path="/quote" element={<Quote />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/admin" element={<Dashboard />} />
-          
           <Route path="/admin" element={<AdminLayout />}>
             <Route index element={<AdminDashboard />} />
             <Route path="products" element={<AdminProducts />} />
